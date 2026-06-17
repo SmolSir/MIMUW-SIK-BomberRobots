@@ -13,3 +13,5 @@ include_directories(${Boost_INCLUDE_DIR} include)
 
 add_executable(robots-client client.cpp)
 target_link_libraries(robots-client ${Boost_LIBRARIES})
+add_executable(robots-server server.cpp)
+target_link_libraries(robots-server ${Boost_LIBRARIES})
